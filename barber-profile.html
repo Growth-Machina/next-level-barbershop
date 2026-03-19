@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sammy Styles - Head Barber | Next Level Dominican Barbershop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-dark': '#222222',
+                        'brand-blue': '#0077b6',
+                        'brand-light': '#f8f9fa',
+                        'brand-gray': '#adb5bd',
+                        'brand-green': '#90be6d'
+                    },
+                    fontFamily: {
+                        'heading': ['Oswald', 'sans-serif'],
+                        'body': ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Oswald', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-brand-dark text-white sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-blue to-brand-green rounded-full flex items-center justify-center font-heading font-bold text-lg">
+                        NL
+                    </div>
+                    <div>
+                        <div class="font-heading font-bold text-xl leading-tight">NEXT LEVEL</div>
+                        <div class="text-xs text-brand-gray">Dominican Barbershop</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-brand-blue transition">Home</a>
+                    <a href="barbers.html" class="text-brand-blue font-semibold">Barbers</a>
+                    <a href="services.html" class="hover:text-brand-blue transition">Services</a>
+                    <a href="gallery.html" class="hover:text-brand-blue transition">Gallery</a>
+                    <a href="about.html" class="hover:text-brand-blue transition">About</a>
+                    <a href="contact.html" class="hover:text-brand-blue transition">Contact</a>
+                    <a href="https://booksy.com/en-us/1535494_next-level-dominican-barber-shop-salon_barber-shop_27085_monroe" target="_blank" class="bg-brand-blue hover:bg-blue-600 text-white px-6 py-2 rounded-full font-semibold transition">
+                        Book Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Nav -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="index.html" class="block hover:text-brand-blue transition">Home</a>
+                <a href="barbers.html" class="block text-brand-blue font-semibold">Barbers</a>
+                <a href="services.html" class="block hover:text-brand-blue transition">Services</a>
+                <a href="gallery.html" class="block hover:text-brand-blue transition">Gallery</a>
+                <a href="about.html" class="block hover:text-brand-blue transition">About</a>
+                <a href="contact.html" class="block hover:text-brand-blue transition">Contact</a>
+                <a href="https://booksy.com/en-us/1535494_next-level-dominican-barber-shop-salon_barber-shop_27085_monroe" target="_blank" class="block bg-brand-blue hover:bg-blue-600 text-white px-6 py-2 rounded-full font-semibold text-center transition">
+                    Book Now
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Back Button -->
+    <div class="bg-white border-b">
+        <div class="container mx-auto px-4 py-4">
+            <a href="barbers.html" class="inline-flex items-center gap-2 text-brand-blue hover:underline">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+                Back to All Barbers
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-brand-dark via-gray-900 to-brand-blue text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-block mb-4 px-4 py-2 bg-brand-green bg-opacity-20 rounded-full border border-brand-green">
+                        <span class="text-brand-green font-semibold">HEAD BARBER</span>
+                    </div>
+                    <h1 class="font-heading text-5xl md:text-6xl font-bold mb-4">
+                        SAMMY STYLES
+                    </h1>
+                    <p class="text-2xl text-brand-blue mb-6">
+                        Master Fades & Precision Cuts
+                    </p>
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="flex items-center gap-1 text-yellow-500">
+                            <span class="text-2xl">★★★★★</span>
+                        </div>
+                        <span class="text-brand-gray">150+ Reviews</span>
+                    </div>
+                    <a href="https://booksy.com/en-us/1535494_next-level-dominican-barber-shop-salon_barber-shop_27085_monroe" target="_blank" class="inline-block bg-brand-blue hover:bg-blue-600 text-white px-8 py-4 rounded-full font-heading font-semibold text-lg transition transform hover:scale-105">
+                        Book with Sammy
+                    </a>
+                </div>
+                <div>
+                    <div class="aspect-square bg-gradient-to-br from-brand-blue to-blue-800 rounded-lg flex items-center justify-center shadow-2xl">
+                        <span class="text-white text-9xl font-heading font-bold">SS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-heading text-4xl font-bold mb-6">ABOUT SAMMY</h2>
+                <div class="space-y-4 text-lg text-gray-700">
+                    <p>
+                        With over 15 years of experience in the barbering industry, Sammy Styles has established himself as one of the most sought-after barbers in Monroe, North Carolina. Originally from Santo Domingo, Dominican Republic, Sammy brings authentic Dominican barbering techniques combined with modern American styles.
+                    </p>
+                    <p>
+                        Sammy's passion for precision and attention to detail is evident in every cut. He specializes in creating razor-sharp fades that blend seamlessly, crisp line ups that define your look, and custom styles tailored to each client's face shape and personal aesthetic.
+                    </p>
+                    <p>
+                        As the Head Barber at Next Level Dominican Barbershop & Salon, Sammy has built a loyal following of clients who trust him to keep them looking fresh. His philosophy is simple: every client deserves to leave the chair feeling confident and looking their absolute best.
+                    </p>
+                    <p>
+                        When he's not behind the chair, Sammy enjoys mentoring younger barbers, staying current with the latest trends and techniques, and spending time with his family in the Monroe community.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="py-20 bg-brand-light">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-heading text-4xl font-bold mb-12 text-center">SPECIALTIES & EXPERTISE</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-lg p-6 shadow-md">
+                        <div class="w-12 h-12 bg-brand-blue rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Precision Fades</h3>
+                        <p class="text-gray-700">
+                            Flawless blending from skin to length. Low, mid, or high fades executed with surgical precision.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-lg p-6 shadow-md">
+                        <div class="w-12 h-12 bg-brand-green rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Razor Sharp Line Ups</h3>
+                        <p class="text-gray-700">
+                            Crisp, clean edges that define your hairline and beard. Straight lines that stay fresh longer.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-lg p-6 shadow-md">
+                        <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Custom Styling</h3>
+                        <p class="text-gray-700">
+                            Personalized cuts designed for your face shape, hair texture, and lifestyle.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-lg p-6 shadow-md">
+                        <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold mb-2">Beard Sculpting</h3>
+                        <p class="text-gray-700">
+                            Expert beard trimming and shaping to complement your haircut perfectly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-heading text-4xl font-bold mb-12 text-center">SERVICES & PRICING</h2>
+                <div class="space-y-4">
+                    <div class="bg-brand-light rounded-lg p-6 flex items-center justify-between">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold mb-1">Haircut No Beard</h3>
+                            <p class="text-brand-gray">Premium haircut with precision fade</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-heading font-bold text-brand-blue">$35+</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6 flex items-center justify-between">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold mb-1">Haircut With Beard</h3>
+                            <p class="text-brand-gray">Full grooming experience with hot towel</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-heading font-bold text-brand-blue">$40</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6 flex items-center justify-between">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold mb-1">Shape Up / Line Up</h3>
+                            <p class="text-brand-gray">Razor-sharp edges and clean lines</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-heading font-bold text-brand-blue">$25</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6 flex items-center justify-between">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold mb-1">Hot Towel Shave</h3>
+                            <p class="text-brand-gray">Traditional straight razor shave</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-heading font-bold text-brand-blue">$30</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6 flex items-center justify-between">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold mb-1">The Works</h3>
+                            <p class="text-brand-gray">Haircut + Beard + Hot Towel - Complete package</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-heading font-bold text-brand-blue">$65</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <a href="https://booksy.com/en-us/1535494_next-level-dominican-barber-shop-salon_barber-shop_27085_monroe" target="_blank" class="inline-block bg-brand-blue hover:bg-blue-600 text-white px-8 py-4 rounded-full font-heading font-semibold text-lg transition">
+                        Book Your Service with Sammy
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 bg-brand-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="font-heading text-4xl font-bold mb-12 text-center">SAMMY'S WORK</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <div class="aspect-square bg-gradient-to-br from-brand-blue to-blue-900 rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-blue-700 to-brand-blue rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-brand-blue to-indigo-700 rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-indigo-600 to-brand-blue rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-brand-blue to-blue-800 rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-blue-600 to-brand-blue rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-brand-blue to-blue-900 rounded-lg"></div>
+                    <div class="aspect-square bg-gradient-to-br from-blue-800 to-indigo-800 rounded-lg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Section -->
+    <section class="py-20 bg-brand-light">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-heading text-4xl font-bold mb-6">FOLLOW SAMMY'S WORK</h2>
+                <p class="text-xl text-brand-gray mb-8">
+                    Check out Sammy's latest cuts and styles on Instagram
+                </p>
+                <a href="https://www.instagram.com/nextleveldominicanbarbershop" target="_blank" class="inline-flex items-center gap-2 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-8 py-4 rounded-full font-heading font-semibold text-lg transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    Follow on Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Reviews -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-heading text-4xl font-bold mb-12 text-center">WHAT CLIENTS SAY</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-brand-light rounded-lg p-6">
+                        <div class="flex items-center gap-1 text-yellow-500 mb-3">
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">
+                            "Sammy is the best barber I've ever had. His fades are absolutely perfect every time. Won't trust anyone else with my hair!"
+                        </p>
+                        <div class="font-semibold">Marcus J.</div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6">
+                        <div class="flex items-center gap-1 text-yellow-500 mb-3">
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">
+                            "The attention to detail is unmatched. Sammy takes his time and makes sure everything is perfect. Highly recommend!"
+                        </p>
+                        <div class="font-semibold">David R.</div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6">
+                        <div class="flex items-center gap-1 text-yellow-500 mb-3">
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">
+                            "Been going to Sammy for 3 years. Consistent excellence every single time. Best barber in Monroe!"
+                        </p>
+                        <div class="font-semibold">Tyrone W.</div>
+                    </div>
+
+                    <div class="bg-brand-light rounded-lg p-6">
+                        <div class="flex items-center gap-1 text-yellow-500 mb-3">
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">
+                            "Professional, skilled, and personable. Sammy knows how to make you look and feel your best. 10/10 recommend."
+                        </p>
+                        <div class="font-semibold">Chris M.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-brand-dark to-brand-blue text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="font-heading text-4xl md:text-5xl font-bold mb-6">
+                READY TO EXPERIENCE THE SAMMY STYLES DIFFERENCE?
+            </h2>
+            <p class="text-xl text-brand-gray mb-8 max-w-2xl mx-auto">
+                Book your appointment today and join the hundreds of satisfied clients who trust Sammy for their grooming needs
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://booksy.com/en-us/1535494_next-level-dominican-barber-shop-salon_barber-shop_27085_monroe" target="_blank" class="inline-block bg-brand-green hover:bg-green-600 text-white px-8 py-4 rounded-full font-heading font-semibold text-lg transition transform hover:scale-105">
+                    Book with Sammy Now
+                </a>
+                <a href="barbers.html" class="inline-block border-2 border-white hover:bg-white hover:text-brand-dark text-white px-8 py-4 rounded-full font-heading font-semibold text-lg transition">
+                    View All Barbers
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-brand-blue to-brand-green rounded-full flex items-center justify-center font-heading font-bold text-xl">
+                            NL
+                        </div>
+                        <div>
+                            <div class="font-heading font-bold text-xl leading-tight">NEXT LEVEL</div>
+                            <div class="text-xs text-brand-gray">Dominican Barbershop</div>
+                        </div>
+                    </div>
+                    <p class="text-brand-gray">
+                        Premium grooming experience in Monroe, NC
+                    </p>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-heading text-lg font-bold mb-4">Contact</h3>
+                    <div class="space-y-2 text-brand-gray">
+                        <p>1829 Dickerson Blvd<br>Monroe, NC 28110</p>
+                        <p><a href="tel:7046358147" class="hover:text-brand-blue transition">(704) 635-8147</a></p>
+                    </div>
+                </div>
+
+                <!-- Hours -->
+                <div>
+                    <h3 class="font-heading text-lg font-bold mb-4">Hours</h3>
+                    <div class="space-y-2 text-brand-gray">
+                        <p>Monday - Saturday<br>9:00 AM - 7:00 PM</p>
+                        <p>Sunday<br>10:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Social -->
+                <div>
+                    <h3 class="font-heading text-lg font-bold mb-4">Connect</h3>
+                    <div class="space-y-3">
+                        <a href="https://www.instagram.com/nextleveldominicanbarbershop" target="_blank" class="flex items-center gap-2 text-brand-gray hover:text-brand-blue transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                            Instagram
+                        </a>
+                        <a href="https://booksy.com/en-us/1535494_next-level-dominican-barber-shop-salon_barber-shop_27085_monroe" target="_blank" class="flex items-center gap-2 text-brand-gray hover:text-brand-blue transition">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Book on Booksy
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-8 text-center text-brand-gray">
+                <p>&copy; 2024 Next Level Dominican Barbershop & Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/17046358147" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition transform hover:scale-110 z-50">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
